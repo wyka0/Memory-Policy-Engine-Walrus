@@ -388,20 +388,6 @@ Memory-Policy-Engine-Walrus/
 
 ---
 
-## Demo
-
-A 2-3 minute demonstration is available in `demo/demo-script.md`. The demo walks through the complete lifecycle of the Memory Policy Engine:
-
-1. **Proactive recall.** Session starts, agent recalls project context without prompting and displays the Memory Ledger.
-2. **Classified storage.** User states facts about themselves and their project. The agent classifies each one, stores it, and shows the ledger entry.
-3. **Conflict detection.** User contradicts a previously stored preference. The agent detects the conflict, asks for confirmation, and updates with a visible ledger entry.
-4. **Document analysis.** User pastes a document. The agent calls `analyze` and extracts multiple classified facts automatically.
-5. **Cross-session recall.** In a fresh session, the agent demonstrates that all prior facts persist and are retrievable.
-6. **Recovery.** Simulate index loss. The agent detects empty recall, calls `restore`, and recovers all memories.
-7. **Safety enforcement.** User attempts to store a password. The agent rejects it and explains why.
-
----
-
 ## Security
 
 The Memory Policy Engine intentionally rejects the following input types at Gate 0:
